@@ -5,7 +5,17 @@
 * Etat de configuration du service
 * Documentation du service
 * Sécurisation du service
-#  B) Service Web Public
+# B) Service Web Public
+* Analyse Service
+* Etat de configuration du service
+* Documentation du service
+* Sécurisation du service
+# C) Service DNS Externe
+* Analyse Service
+* Etat de configuration du service
+* Documentation du service
+* Sécurisation du service
+# D) Service Gestion du Prototype
 * Analyse Service
 * Etat de configuration du service
 * Documentation du service
