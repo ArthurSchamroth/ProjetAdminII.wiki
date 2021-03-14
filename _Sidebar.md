@@ -2,7 +2,7 @@
 * [Home](https://github.com/ArthurSchamroth/ProjetAdminII/wiki)
 # A) Service DNS Public
 * [Analyse Service](https://github.com/ArthurSchamroth/ProjetAdminII/wiki/Analyse-Service-DNS-Public)
-* Etat de configuration du service
+* [Etat de configuration du service](https://github.com/ArthurSchamroth/ProjetAdminII/wiki/Etat-de-configuration-DNS-Public)
 * Documentation du service
 * Sécurisation du service
 # B) Service Web Public
