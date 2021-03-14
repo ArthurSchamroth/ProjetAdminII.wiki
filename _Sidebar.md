@@ -3,7 +3,7 @@
 # A) Service DNS Public
 * [Analyse Service](https://github.com/ArthurSchamroth/ProjetAdminII/wiki/Analyse-Service-DNS-Public)
 * [Etat de configuration du service](https://github.com/ArthurSchamroth/ProjetAdminII/wiki/Etat-de-configuration-DNS-Public)
-* Documentation du service
+* [Documentation du service](https://github.com/ArthurSchamroth/ProjetAdminII/wiki/Documentation-du-DNS-Public)
 * Sécurisation du service
 # B) Service Web Public
 * Analyse Service
