@@ -10,12 +10,22 @@
 * Etat de configuration du service
 * Documentation du service
 * Sécurisation du service
-# C) Service DNS Externe
+# C) Service Mail
 * [Analyse Service](https://github.com/ArthurSchamroth/ProjetAdminII/wiki/Analyse-Service-DNS-Public)
 * Etat de configuration du service
 * Documentation du service
 * Sécurisation du service
-# D) Gestion du Prototype
+# D) Services Internes
+* [Analyse Service](https://github.com/ArthurSchamroth/ProjetAdminII/wiki/Analyse-Service-DNS-Public)
+* Etat de configuration du service
+* Documentation du service
+* Sécurisation du service
+# E) VoIP
+* [Analyse Service](https://github.com/ArthurSchamroth/ProjetAdminII/wiki/Analyse-Service-DNS-Public)
+* Etat de configuration du service
+* Documentation du service
+* Sécurisation du service
+# F) Gestion du Prototype
 * [Analyse et schéma](https://github.com/ArthurSchamroth/ProjetAdminII/wiki/Analyse-Gestion-du-Prototype)
 * Configuration 
 * Documentation du service
