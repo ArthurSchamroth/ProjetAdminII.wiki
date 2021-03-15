@@ -15,8 +15,8 @@
 * Etat de configuration du service
 * Documentation du service
 * Sécurisation du service
-# D) Service Gestion du Prototype
-* [Analyse Service](https://github.com/ArthurSchamroth/ProjetAdminII/wiki/Analyse-Gestion-du-Prototype)
-* Etat de configuration du service
+# D) Gestion du Prototype
+* [Analyse et schéma](https://github.com/ArthurSchamroth/ProjetAdminII/wiki/Analyse-Gestion-du-Prototype)
+* Configuration 
 * Documentation du service
 * Sécurisation du service
