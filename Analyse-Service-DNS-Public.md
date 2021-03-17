@@ -15,6 +15,15 @@ Plusieurs types de DNS pourrait répondre à notre besoin, en effet, MaraDNS, Po
 * PowerDNS : Il s'agit d'un serveur libre de nom de domaine (Licence GNU GPL). Il permet la gestion des noms de domaines directement depuis une base de données PostgresSQL ou MySQL.
 * Cloudflare : Il s'agit d'une entreprise américaine qui propose un réseau de distribution de contenu, des services de sécurité internet et des services distribués de serveur de noms de domaine, le système fonctionne comme un serveur proxy inversé pour les sites Web. 
 * BIND : Il s'agit d'un serveur DNS agissant sur deux points importants, il s'agit d'un résolveur récursif dans son réseau et il agit également comme serveur de noms avec autorités dans les différents domaines de ce même réseau.
+
+## Comparaison différentes solutions
+| Noms DNS      | Résolveur récursif    | Serveur DNS Pur | Serveur Autoritaire                      
+| ------------- | --------------------- | --------------- | ---------------------------------------- |
+| MaraDNS       | Non                   | Oui             | Oui                                      |
+| PowerDNS      | Non                   | Oui             | Non                                      |
+| CloudFlare    | Non                   | Non             | Non                                      |
+| BIND          | Oui (dans son réseau) | Oui             | Oui (dans différents domaines du réseau) |
+
 ## Choix, descriptif et justification de la solution
 Pour la mise en place de ce service, nous avons décidé de travailler avec le serveur DNS BIND car il s'agit du serveur DNS le plus utilisé, en effet, celui-ci est utilisé dans 79% des cas sur internet.<br> Nous pensons également qu'il s'agit d'un serveur DNS capable de réaliser l'ensemble des demandes pour ce service. <br>
 Nous avons décidé d'utiliser plus particulièrement la version BIND9 car celle-ci corrige d'importantes lacunes de sécurité, en effet BIND9 est une réécriture complète des anciennes version.<br>
