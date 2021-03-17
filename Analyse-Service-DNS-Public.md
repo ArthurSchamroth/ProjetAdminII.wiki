@@ -10,7 +10,7 @@ L'outil Web sera quant à lui uniquement accessible depuis le réseau interne et
 # Identification et comparaisons des solutions possibles
 ## Descriptif des solutions possibles
 Plusieurs types de DNS pourrait répondre à notre besoin, en effet, MaraDNS, PowerDNS, Cloudflare, Bind, ... sont des possibilités tout à fait envisageables pour la réalisation et la mise en place de ce service.
-## Comparatif 
+## Listing et Description
 * MaraDNS : Il s'agit d'un serveur DNS présent, dans sa dernière version stable, sur les dépôts officiels de Debian. Il s'agit également d'un serveur autoritaire et non d'un serveur récursif, ce qui signifie qu'il s'agira du dernier de tous les serveurs DNS interrogés à donner l'IP finale recherchée par tout le processus. 
 * PowerDNS : Il s'agit d'un serveur libre de nom de domaine (Licence GNU GPL). Il permet la gestion des noms de domaines directement depuis une base de données PostgresSQL ou MySQL.
 * Cloudflare : Il s'agit d'une entreprise américaine qui propose un réseau de distribution de contenu, des services de sécurité internet et des services distribués de serveur de noms de domaine, le système fonctionne comme un serveur proxy inversé pour les sites Web. 
