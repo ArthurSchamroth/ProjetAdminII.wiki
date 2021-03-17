@@ -1,10 +1,8 @@
 # Besoins Techniques
 * Le client a besoin de créer un sous-domaine au domaine "ephec-ti.be" afin de permettre la mise en place de deux sites et d'un outil web pour l'entreprise. <br>
-Le premier est destiné au grand public et présentera les différents produits de l'entreprise. (www.woodytoys.be)<br>
-Le second sera destiné aux revendeurs et permettra l'interaction en B2B. (b2b.woodytoys.be)<br>
+* Le premier est destiné au grand public et présentera les différents produits de l'entreprise. (www.woodytoys.be)<br>
+* Le second sera destiné aux revendeurs et permettra l'interaction en B2B. (b2b.woodytoys.be)<br>
 L'outil Web sera quant à lui uniquement accessible depuis le réseau interne et permettra la gestion des contacts clients, des commandes, des stocks et l'organisation de la production.
-
-* Il désire également obtenir certaines informations sur le gestionnaire du Name Serveur du domaine Parent afin de récupérer tous les requêtes directement sur l'infrastructure des développeurs. 
 * Il désire également que chaque poste de travail puissent accéder au réseau externe. 
 * Pour ces différentes raisons, la mise en place d'un système DNS est nécessaire. 
 # Identification et comparaisons des solutions possibles
@@ -25,7 +23,7 @@ Plusieurs types de DNS pourrait répondre à notre besoin, en effet, MaraDNS, Po
 | BIND          | Oui (dans son réseau) | Oui             | Oui (dans différents domaines du réseau) |
 
 ## Choix, descriptif et justification de la solution
-Pour la mise en place de ce service, nous avons décidé de travailler avec le serveur DNS BIND car il s'agit du serveur DNS le plus utilisé, en effet, celui-ci est utilisé dans 79% des cas sur internet.<br> Nous pensons également qu'il s'agit d'un serveur DNS capable de réaliser l'ensemble des demandes pour ce service. <br>
+Pour la mise en place de ce service, nous avons décidé de travailler avec le serveur DNS BIND car il s'agit du serveur DNS le plus utilisé, en effet, celui-ci est utilisé dans 79% des cas sur internet.<br> Nous pensons également qu'il s'agit d'un serveur DNS capable de réaliser l'ensemble des demandes pour ce service, car je pense que le fait que le DNS puisse à la fois être un résolveur récursif et autoritaire soit un gros point fort dans notre projet. <br>
 Nous avons décidé d'utiliser plus particulièrement la version BIND9 car celle-ci corrige d'importantes lacunes de sécurité, en effet BIND9 est une réécriture complète des anciennes version.<br>
 De part sa popularité, nous avons constaté qu'une multitude de documentations existait quant à son utilisation, cela nous aidera par la suite lors de son implémentation.  
 
