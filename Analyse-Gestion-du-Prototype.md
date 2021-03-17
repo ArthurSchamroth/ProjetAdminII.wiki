@@ -11,7 +11,7 @@ Ainsi nous retrouverons :
 # Gestion des services
 Pour ce qui concerne la gestions et le stockage des différents services, nous avons décidé d'utiliser Docker, bien qu'il existe certainement d'autres outils permettant la gestion des services, celui nous a déjà été présenté et nous avons eu la possibilité de déjà prendre en main.
 
-
+### **_Schamroth Arthur_**
 
 
 
