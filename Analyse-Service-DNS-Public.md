@@ -12,7 +12,7 @@ Plusieurs types de DNS pourrait répondre à notre besoin, en effet, MaraDNS, Po
 ## Listing et Description
 * MaraDNS : Il s'agit d'un serveur DNS présent, dans sa dernière version stable, sur les dépôts officiels de Debian. Il s'agit également d'un serveur autoritaire et non d'un serveur récursif, ce qui signifie qu'il s'agira du dernier de tous les serveurs DNS interrogés à donner l'IP finale recherchée par tout le processus. 
 * PowerDNS : Il s'agit d'un serveur libre de nom de domaine (Licence GNU GPL). Il permet la gestion des noms de domaines directement depuis une base de données PostgresSQL ou MySQL.
-* Cloudflare : Il s'agit d'une entreprise américaine qui propose un réseau de distribution de contenu, des services de sécurité internet et des services distribués de serveur de noms de domaine, le système fonctionne comme un serveur proxy inversé pour les sites Web. 
+* OpenDNS : Il s'agit d'un service gratuit de redirection DNS. Il se consulte via deux serveurs DNS récursif accessibles sous certaines IP anycasts. 
 * BIND : Il s'agit d'un serveur DNS agissant sur deux points importants, il s'agit d'un résolveur récursif dans son réseau et il agit également comme serveur de noms avec autorités dans les différents domaines de ce même réseau.
 
 ## Comparaison différentes solutions
