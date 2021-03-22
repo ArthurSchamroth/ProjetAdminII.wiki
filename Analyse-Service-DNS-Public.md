@@ -33,7 +33,7 @@ Contrairement à d'autres, ce serveur peut être utilisé sur une multitude de s
 # Modélisation Réseau
 
 ## Schémas Logique 
-![SchémaDNS](https://user-images.githubusercontent.com/49406566/111488821-e5030c80-8739-11eb-838a-5689a637f0cc.PNG)
+![SchémaDNS](https://user-images.githubusercontent.com/49406566/111981100-7e9a3780-8b07-11eb-8000-9354e2f52aa3.PNG)
 
 ## Explication Schéma
 Afin de modéliser notre réseau, nous avons décidé de diviser celui-ci en 3 zone bien distinctes chacune contenant des éléments essentiels au reste du réseau.<br>
