@@ -16,7 +16,7 @@
 * [Documentation du service]
 * [Sécurisation du service]
 # D) Services Internes
-* [Analyse Service](https://github.com/ArthurSchamroth/ProjetAdminII/wiki/Analyse-Service-DNS-Public)
+* [Analyse Service](https://github.com/ArthurSchamroth/ProjetAdminII/wiki/Analyse-Service-Interne)
 * [Etat de configuration du service]
 * [Documentation du service]
 * [Sécurisation du service]
