@@ -21,7 +21,7 @@
 * [Documentation du service]
 * [Sécurisation du service]
 # E) VoIP
-* [Analyse Service](https://github.com/ArthurSchamroth/ProjetAdminII/wiki/Analyse-Service-DNS-Public)
+* [Analyse Service](https://github.com/ArthurSchamroth/ProjetAdminII/wiki/Analyse-VoIP)
 * [Etat de configuration du service]
 * [Documentation du service]
 * [Sécurisation du service]
