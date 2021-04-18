@@ -1,5 +1,5 @@
 # Schéma du prototype
-![SchémaProtoDéfinitif](https://user-images.githubusercontent.com/49406566/115148255-091a7c00-a05f-11eb-94e0-bbb3bf458438.PNG)
+![SchémaProtoDéfinitif](https://user-images.githubusercontent.com/49406566/115148495-256ae880-a060-11eb-8346-9ee655696d02.PNG)
 
 # Explications Schéma
 Nous avons décidé de répartir nos trois VPS dans les trois zones du réseau.<br>
