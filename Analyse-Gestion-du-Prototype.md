@@ -18,6 +18,10 @@ Ces services font parties de l'intranet car ils sont exclusifs à la société e
 
 * Enfin, nous avons décidé de regrouper le SOA externe, le Web, le Mail et le VoIP dans un groupe le "DNZ" (zone démilitarisée), car il s'agit de services pouvant être utilisé de l'extérieur mais qui ne doivent pas forcément accéder au réseau local de l'entreprise. 
 
+# Transposabilité de la configuration 
+Les configurations sont facilement transposables et applicable dans le cadre de l'entreprise étant donné que chacune sera stockée et traitée dans des containers Docker. Toutes les configurations seront également accessibles dans différentes sections du GitHub.<br>
+Le fait d'avoir séparé l'intranet et les utilisateurs sur deux VPS différents ne posent pas réellement de problème puisque leur liaison sera facilitée de par l'utilisation de Docker.
+
 # Gestion des services
 Pour ce qui concerne la gestions et le stockage des différents services, nous avons décidé d'utiliser Docker, bien qu'il existe certainement d'autres outils permettant la gestion des services, celui nous a déjà été présenté et nous avons eu la possibilité de déjà prendre en main.
 
