@@ -1,4 +1,8 @@
 # Besoins Techniques
+Pour réaliser ce service, le responsable devra gérer plusieurs points tels que la création et la configuration de container Docker afin d'enregistrer les images du service DNS. <br>
+L'installation et la configuration de BIND sur son VPS afin de permettre l'implémentation du résolveur externe ainsi que celle du SOA. Lorsque le responsable intègrera ce SOA, il devrai également gérer le fichier de zone.<br> 
+BIND sera également très utile pour l'intégration d'autres services et en particulier les services internes dans lesquels nous retrouvons à nouveau un résolveur DNS ainsi qu'un SOA.<br>
+Ces différents points permettront la mise en place de différents services offerts en externe : 
 * Le client a besoin de créer un sous-domaine au domaine "ephec-ti.be" afin de permettre la mise en place de deux sites et d'un outil web pour l'entreprise.
 * Le premier est destiné au grand public et présentera les différents produits de l'entreprise. (www.woodytoys.be)
 * Le second sera destiné aux revendeurs et permettra l'interaction en B2B. (b2b.woodytoys.be)<br>
@@ -27,7 +31,7 @@ Plusieurs types de DNS pourrait répondre à notre besoin, en effet, MaraDNS, Po
 | BIND         | Oui                  | Oui                   |Très répandu|
 
 # Modélisation Réseau
-
+![SchémaDNS](https://user-images.githubusercontent.com/49406566/115148993-47656a80-a062-11eb-91f6-68b0842085f1.PNG)
 
 ## Schémas Logique
 
