@@ -1,20 +1,50 @@
 # Besoins Techniques
-* Les clients de l’entreprise doivent pouvoir contacter l’entreprise par internet en utilisant le VoIP. Tous les appels entrant doivent arriver sur le pc de la secrétaire en VoIP.
-* Concernant les communications interne à l'entreprise:
-    - Pour les ouvriers : Ils ont à leurs dispositions 2 téléphones IP, un dans le hangar et l’autre dans l’atelier, pour leurs permettre de joindre les autres départements interne de l’entreprise.
-    - Pour les secrétaires : Ils disposent d’un softphone pour joindre n’importe qui que ce soit interne ou externe à l’entreprise.
-    - Pour les comptables : Ils ont :
-      * Un seul et unique numéro accessible depuis l’extérieur de l’entreprise et qui renvoie vers le premier comptable disponible.
-      * Un numéro différent pour chaque bureau pour joindre l’extérieur et l’intérieur.
-    - Pour les commerciaux : Ils ont :
-      * Un téléphone IP dans leur bureau pour contacter l’extérieur et l’intérieur de l’entreprise.
-      * Un smartphone chacun pour contacter n’importe qui lors de déplacement.
-    - Pour la direction : Ils disposent d’une téléphone IP pour joindre n’importe qui en interne et en externe mais ils ne peuvent être join qu’en passant d’abord par le secrétariat.
-    - Pour tous les employés : Ils ont une boite vocale.
+* Le client a besoin de créer un sous-domaine au domaine "ephec-ti.be" afin de permettre la mise en place de deux sites et d'un outil web pour l'entreprise.
+* Le premier est destiné au grand public et présentera les différents produits de l'entreprise. (www.woodytoys.be)
+* Le second sera destiné aux revendeurs et permettra l'interaction en B2B. (b2b.woodytoys.be)<br>
+L'outil Web sera quant à lui uniquement accessible depuis le réseau interne et permettra la gestion des contacts clients, des commandes, des stocks et l'organisation de la production.
+* Il désire également que chaque poste de travail puissent accéder au réseau externe.
+* Pour ces différentes raisons, la mise en place d'un système DNS est nécessaire.
 
-# Identification et comparaisons des solutions possibles
+# Identification et comparaisons des solutions possibles 
+
 ## Descriptif des solutions possibles
-* Nous avons fait quelques recherches pour comparer certaines possibilité. Nous nous sommes rendu compte qu’il existait assez peu de possibilité différentes qui peuvent être aussi complète qu’Asterisk. Nous n’avons donc pas comparer plus que ça les différentes possibilités.
+Plusieurs types de DNS pourrait répondre à notre besoin, en effet, MaraDNS, PowerDNS, Cloudflare, Bind, ... sont des possibilités tout à fait envisageables pour la réalisation et la mise en place de ce service.
 
-### **_Grégoire Nathan_**
+## Listing et Description
+* MaraDNS : Il s'agit d'un serveur DNS présent, dans sa dernière version stable, sur les dépôts officiels de Debian. Il s'agit également d'un serveur autoritaire et non d'un serveur récursif, ce qui signifie qu'il s'agira du dernier de tous les serveurs DNS interrogés à donner l'IP finale recherchée par tout le processus.
+* PowerDNS : Il s'agit d'un serveur libre de nom de domaine (Licence GNU GPL). Il permet la gestion des noms de domaines directement depuis une base de données PostgresSQL ou MySQL.
+* OpenDNS : Il s'agit d'un service gratuit de redirection DNS. Il se consulte via deux serveurs DNS récursif accessibles sous certaines IP anycasts.
+* BIND : Il s'agit d'un serveur DNS agissant sur deux points importants, il s'agit d'un résolveur récursif dans son réseau et il agit également comme serveur de noms avec autorités dans les différents domaines de ce même réseau.
+
+## Comparaison différentes solutions
+
+|   Noms DNS   |   Résolveur Récursif |   Serveur Autoritaire | Popularité |
+|------------- | -------------------- | --------------------- | ---------- |
+| MaraDNS      | Non                  | Oui                   |            |
+| PowerDNS     | Non                  | Non                   |            |
+| OpenDNS      | Oui                  | Non                   |            |
+| BIND         | Oui                  | Oui                   |Très répandu|
+
+# Modélisation Réseau
+
+
+## Schémas Logique
+
+## Explication Schéma
+Afin de modéliser notre réseau, nous avons décidé de diviser celui-ci en 3 zone bien distinctes chacune contenant des éléments essentiels au reste du réseau.
+* L'Entreprise : Il s'agit d'une zone composée de 5 sous-réseaux représentant les 5 domaines de travail des employés, la direction, les commerciaux, la comptabilité, le secrétariat et l'atelier.
+* Le DMZ : Il s'agit d'une zone contenant les éléments accessibles depuis le réseau externe (via internet) et depuis le réseau interne. Cette zone est protégée des deux cotés par des pare-feu.<br>On y retrouve des services tels que SOA externe, le Web (Site vitrine et des revendeurs), le service Mail et le service VoIP.
+* Le réseau interne : Il s'agit des services utilisables depuis la société et qui sont modifiables par celle-ci. On y retrouve le ERP (Intranet), le service SOA interne, la base de données et le résolveur DNS.<br>Les routeurs sont quant à eux présents pour "gérer" les différentes zones et permettre la mise en place des différents sous-réseaux dans celles-ci.<br>Nous retrouvons un réseau externe, il regroupe les visiteurs du site vitrine ainsi que les revendeurs qui ont accès au second site Web dédié à la revente.
+
+# Configuration
+* Créer conteneur avec Docker.
+* Configurer conteneur.
+* Installer BIND9.
+* Configurer BIND9.
+* Configurer SOA externe avec BIND.
+* Configurer fichier de zone.
+* Permette l'utilisation du DNS en IPv6.
+
+### **_Arthur Schamroth_**
 
