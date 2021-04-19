@@ -37,6 +37,17 @@ De par sa popularité, nous avons constaté qu'une multitude de documentations e
 | OpenDNS      | Oui                  | Non                   |            |
 | BIND         | Oui                  | Oui                   |Très répandu|
 
+# Modélisation Réseau
+![SchémaDNS](https://user-images.githubusercontent.com/49406566/115148993-47656a80-a062-11eb-91f6-68b0842085f1.PNG)
+
+## Schémas Logique
+
+## Explication Schéma
+Afin de modéliser notre réseau, nous avons décidé de diviser celui-ci en 3 zone bien distinctes chacune contenant des éléments essentiels au reste du réseau.
+* L'Entreprise : Il s'agit d'une zone composée de 5 sous-réseaux représentant les 5 domaines de travail des employés, la direction, les commerciaux, la comptabilité, le secrétariat et l'atelier.
+* Le DMZ : Il s'agit d'une zone contenant les éléments accessibles depuis le réseau externe (via internet) et depuis le réseau interne. Cette zone est protégée des deux cotés par des pare-feu.<br>On y retrouve des services tels que SOA externe, le Web (Site vitrine et des revendeurs), le service Mail et le service VoIP.
+* Le réseau interne : Il s'agit des services utilisables depuis la société et qui sont modifiables par celle-ci. On y retrouve le ERP (Intranet), le service SOA interne, la base de données et le résolveur DNS.<br>Les routeurs sont quant à eux présents pour "gérer" les différentes zones et permettre la mise en place des différents sous-réseaux dans celles-ci.<br>Nous retrouvons un réseau externe, il regroupe les visiteurs du site vitrine ainsi que les revendeurs qui ont accès au second site Web dédié à la revente.
+
 # Justifications
   1) DNS
       * Pour le DNS, Bind permet de configurer un résolveur et un SOA. Nous devrons donc mettre en place moins de services différents. La même technologie serait utiliser en interne et en externe ce qui facilite la gestion et la configuration.
