@@ -14,7 +14,7 @@ Les possibilités les plus connues concernant les serveurs Web sont Nginx, Apach
       * Apache : Apache est un serveur web open source utiliser dans différents systèmes d’exploitations comme Unix et Windows. Les serveurs sous Apache sont souvent utiliser avec des bases de données MySQL.
       * IIS : Il est compris dans Windows directement et est développé par Microsoft. C’est le troisième service web le plus utilisé après Apache et Nginx. Le défaut d’IIS est qu’il est réservé à une utilisation sous Windows.
   3)	Pour la base de données
-      * Nous utiliserions une base de données MySQL.
+      * Nous utiliserions une base de données MySQL car celle-ci nous a été demandée dans le cahier de charge du projet. Elle se situera dans le réseau interne car il est plus simple de la rapprocher des services qui l'utilise régulièrement tel que le web ERP.
 
 ## Listing et Description
 * MaraDNS : Il s'agit d'un serveur DNS présent, dans sa dernière version stable, sur les dépôts officiels de Debian. Il s'agit également d'un serveur autoritaire et non d'un serveur récursif, ce qui signifie qu'il s'agira du dernier de tous les serveurs DNS interrogés à donner l'IP finale recherchée par tout le processus.
