@@ -16,6 +16,27 @@ Les possibilités les plus connues concernant les serveurs Web sont Nginx, Apach
   3)	Pour la base de données
       * Nous utiliserions une base de données MySQL.
 
+## Listing et Description
+* MaraDNS : Il s'agit d'un serveur DNS présent, dans sa dernière version stable, sur les dépôts officiels de Debian. Il s'agit également d'un serveur autoritaire et non d'un serveur récursif, ce qui signifie qu'il s'agira du dernier de tous les serveurs DNS interrogés à donner l'IP finale recherchée par tout le processus.
+* PowerDNS : Il s'agit d'un serveur libre de nom de domaine (Licence GNU GPL). Il permet la gestion des noms de domaines directement depuis une base de données PostgresSQL ou MySQL.
+* OpenDNS : Il s'agit d'un service gratuit de redirection DNS. Il se consulte via deux serveurs DNS récursif accessibles sous certaines IP anycasts.
+* BIND : Il s'agit d'un serveur DNS agissant sur deux points importants, il s'agit d'un résolveur récursif dans son réseau et il agit également comme serveur de noms avec autorités dans les différents domaines de ce même réseau.
+
+## Choix, descriptif et justification de la solution
+Pour la mise en place de ce service, nous avons décidé de travailler avec le serveur DNS BIND car il s'agit du serveur DNS le plus utilisé, en effet, celui-ci est utilisé dans 79% des cas sur internet.<br>
+Il s'agit également d'un serveur avec nous avons déjà eu l'occasion de travailler et que nous commençons à connaitre.<br>  
+Nous pensons que son utilisation nous permettra de réaliser l'ensemble de ce service mais également dans les autres dans lesquels il sera également impliqué. En effet, nous devrons également travailler avec Docker et l'utilisation des deux services semblent totalement compatibles.
+De par sa popularité, nous avons constaté qu'une multitude de documentations existait quant à son utilisation, cela nous aidera par la suite lors de son implémentation.<br>
+
+## Comparaison différentes solutions
+
+|   Noms DNS   |   Résolveur Récursif |   Serveur Autoritaire | Popularité |
+|------------- | -------------------- | --------------------- | ---------- |
+| MaraDNS      | Non                  | Oui                   |            |
+| PowerDNS     | Non                  | Non                   |            |
+| OpenDNS      | Oui                  | Non                   |            |
+| BIND         | Oui                  | Oui                   |Très répandu|
+
 # Justifications
   1) DNS
       * Pour le DNS, Bind permet de configurer un résolveur et un SOA. Nous devrons donc mettre en place moins de services différents. La même technologie serait utiliser en interne et en externe ce qui facilite la gestion et la configuration.
