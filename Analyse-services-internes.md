@@ -55,17 +55,17 @@ Afin de modéliser notre réseau, nous avons décidé de diviser celui-ci en 3 z
       * Le serveur web Apache est le un dès plus fiable et les problèmes peuvent être rapidement réglé du à sa grande utilisation.
 
 # Elément de configuration à implémenter
-Zone DNS en interne:
+* Zone DNS en interne:
   * Un SOA interne
   * La zone interne n'est pas accessible depuis l'extérieur
   * Tous les services internes sont référencés dans la zone interne
-Résolution DNS: 
+* Résolution DNS: 
   * Résolveur DNS installé et configuré
   * Résolveur DNS accessible uniquement en interne
-Intranet: 
+* Intranet: 
   * Site accessible uniquement en interne
   * Site affiche une page HTML
   * Utilisation d'une base de donnée en MySQL
-Utilisateurs: 
+* Utilisateurs: 
   * Les postes sont chacun sur un conteneurs docker
   * Chaque poste a accès au réseau interne et externe
