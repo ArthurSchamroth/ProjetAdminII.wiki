@@ -1,17 +1,17 @@
-# Configuration Services Internes (25/04)
-* Implémentation résolveur DNS interne : 22/04
-* Implémentation SOA Interne : 22/04
-* Finalisation service 25/04
+# Pour le 26/04 : Objectif minimum : 5 étoiles. Objectif : 8 étoiles
+* Correction analyse Proto et DNS avec les remarques du dernier coaching (5*).
+* Mise en place de la configuration des services Internes (3*).
+* Avancer dans la configuration du Web Public (2*). 
 
-# Configuration Service Web (25/04)
-* Mise en place de la DB (22/04)
-* Mise en place du site de présentation HTML/CSS (25/04)
-* Mise en place du site pour revendeurs PHP/MySQL (25/04)
+# Pour le 3/05 Objectif minimum : 10 étoiles. Objectif : 12 étoiles.
+* Finalisation des configurations (5*).
+* Documentation VoIP (2*).
+* Commencer documentation Mail (3*).
 
-# Sécurisation du service VoIP (29/04)
+# Pour le 10/05 Objectif minimum : 15 étoiles. Objectif : 20 étoiles.
+* Fin documentation Mail (3*).
+* Sécurisation DNS Public (2*).
+* Sécurisation Prototype (3*). 
 
-# Sécurisation du service Mail (29/04)
-
-# Documentation du service DNS (14/05)
-
-# Documentation de la Gestion de Prototype (14/05)
+# Pour le 17/05 Objectif : 20 étoiles ou plus.
+* Correction des différents points incomplets. 
