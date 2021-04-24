@@ -31,7 +31,8 @@ De plus, le choix de Bind se base également sur le fait qu'il puisse à la fois
 De par sa popularité, nous avons constaté qu'une multitude de documentations existait quant à son utilisation, cela nous aidera par la suite lors de son implémentation.<br>
 
 # Modélisation Réseau
-![SchémaDNS](https://user-images.githubusercontent.com/49406566/115148993-47656a80-a062-11eb-91f6-68b0842085f1.PNG)
+![SchémaDNS](https://user-images.githubusercontent.com/49406566/115956211-cc85cf00-a4fb-11eb-84db-a297d1c659b1.PNG)
+
 
 ## Schémas Logique
 
