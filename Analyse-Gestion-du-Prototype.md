@@ -5,8 +5,8 @@
 Nous avons décidé de répartir nos trois VPS dans les trois zones du réseau.<br>
 Ainsi nous retrouverons :
 * Le 1er VPS (Arthur) : Il regroupe les services de l'intranet, on y retrouvera le web ERP, le SOA interne, la base de données et le résolveur DNS.
-* Le 2ème VPS (Firmin) : Il regroupe des services du DNZ (zone démilitarisée), on y retrouvera le SOA externe et le mail.
-* Le 3ème VPS (Nathan) : Il regroupe des services du DNZ (zone démilitarisée), on y retrouvera le web et le VoIP.
+* Le 2ème VPS (Firmin) : Il regroupe des services du DNZ (zone démilitarisée), on y retrouvera le SOA externe, le mail, le web et le VoIP.
+* Le 3ème VPS (Nathan) : Il regroupe des services du DNZ (zone démilitarisée), on y retrouvera les différents utilisateurs.
 
 # Justification Emplacements Services
 
@@ -25,7 +25,7 @@ Ces services font parties de l'intranet car ils sont exclusifs à la société e
 
 * Nous pourrions penser que le fait de placer la base de données sur un VPS différent de celui du Web pourrait poser problème quant à la bonne mise à jour des sites, des interactions entre ces derniers et les stocks etc, il s'agit effectivement de la limite imposée par cette configuration, le fait qu'une relation directe entre la base de données et le Web semble aux premiers abords plus compliquée. 
 
-* Néanmoins, nous avons tout de même décidé de placer la base de donnée dans l'Intranet puisque seul les personnes de l'entreprise pourront avoir accès à celle-ci, afin de mettre à jour leur sites internet. De plus le fait que celle-ci soit séparée du service web ne posera pas de problème puisqu'on nous mettrons en relation nos différents VPS afin de rendre l'accès à la base de données accessibles par les trois VPS. 
+* Néanmoins, nous avons tout de même décidé de placer la base de donnée dans l'Intranet puisque seules les personnes de l'entreprise pourront avoir accès à celle-ci, afin de mettre à jour leur sites internet. De plus le fait que celle-ci soit séparée du service web ne posera pas de réel problème de mise à jour des sites puisque nous mettrons en relation nos différents VPS afin de rendre l'accès à la base de données accessibles par les trois VPS. 
 
 # Transposabilité de la configuration 
 Les configurations sont facilement transposables et applicable dans le cadre de l'entreprise étant donné que chacune sera stockée et traitée dans des containers Docker.
