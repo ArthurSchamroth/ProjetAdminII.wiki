@@ -1,4 +1,4 @@
-# Besoins Techniques
+# Besoins fonctionnels
 * Les clients de l’entreprise doivent pouvoir contacter l’entreprise par internet en utilisant le VoIP. Tous les appels entrant doivent arriver sur le pc de la secrétaire en VoIP.
 * Concernant les communications interne à l'entreprise:
     - Pour les ouvriers : Ils ont à leurs dispositions 2 téléphones IP, un dans le hangar et l’autre dans l’atelier, pour leurs permettre de joindre les autres départements interne de l’entreprise.
