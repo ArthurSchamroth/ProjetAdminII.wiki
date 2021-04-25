@@ -2,6 +2,7 @@
 * [Home](https://github.com/ArthurSchamroth/ProjetAdminII/wiki)
 * [Planning Commun](https://github.com/ArthurSchamroth/ProjetAdminII/wiki/Planning-Commun)
 * [Planning Perso Arthur Schamroth](https://github.com/ArthurSchamroth/ProjetAdminII/wiki/Planning-Perso-Arthur)
+* [Planning Perso Arthur Schamroth](https://github.com/ArthurSchamroth/ProjetAdminII/wiki/Planning-perso-Gr%C3%A9goire-Nathan)
 # A) Service DNS Public
 * [Analyse Service](https://github.com/ArthurSchamroth/ProjetAdminII/wiki/Analyse-Service-DNS-Public)
 * [Etat de configuration du service](https://github.com/ArthurSchamroth/ProjetAdminII/wiki/Etat-de-configuration-DNS-Public)
