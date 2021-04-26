@@ -41,7 +41,8 @@ Nous avons beson d'acceder aux mails depuis l'interieur et l'exterieur de l'entr
 
 Notre choix s'est porté sur Postfix car il est deja intégré a Dovecot et sa popularité le rend plus fiable 
 
-### Le Client : nous allons utiliser le MUA integré a Postfix : PostfixAdmin pour plus de facilité de configuration 
+### Le Client : 
+Nous allons utiliser le MUA integré a Postfix : PostfixAdmin pour plus de facilité de configuration 
 
 
 
