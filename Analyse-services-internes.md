@@ -7,7 +7,7 @@
 
 * Les différentes possibilités : 
   1) Pour le DNS
-Pour le service DNS, nous auront besoin d’un résolveur et un SOA interne.
+Nous auront besoin d’un résolveur et un SOA interne.
   2) Pour le serveur Web
 Les possibilités les plus connues concernant les serveurs Web sont Nginx, Apache et IIS
       * Nginx : Comme Apache, Nginx est un service d’hébergement web. C’est un serveur web open source et il est le plus utiliser après Apache. Nginx dépasse petit à petit Apache sur certains points.
