@@ -44,7 +44,7 @@ Notre choix s'est porté sur Postfix car il est deja intégré a Dovecot et sa p
 ### Le Client : 
 Nous allons utiliser le MUA integré a Postfix : PostfixAdmin pour plus de facilité de configuration 
 
-# config 
+# Config 
 
 * Installer docker sur un des VPS
 * Installer Dovecot dans un container
