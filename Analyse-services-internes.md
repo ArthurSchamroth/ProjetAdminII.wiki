@@ -5,7 +5,7 @@
   * Un résolveur interne
   * Un service web
 
-* Les différentes possibilités :
+* Les différentes possibilités : 
   1) Pour le DNS
 Pour le service DNS, nous auront besoin d’un résolveur et un SOA interne.
   2) Pour le serveur Web
