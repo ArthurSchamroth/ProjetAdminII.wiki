@@ -2,7 +2,7 @@
 
 L'utilisation des fonctionlitées du mail requiere la mise en place de plusieurs services permetant de faire le lien entre plusieurs clients internes ou externes a l'entreprise. nous avons donc besoin d'un serveur SMTP ainsi, d'un service POP3/IMAP ainsi que d'un DNS. 
 
-Chaque emplopyé disposera de sa propre adresse au format nom.prénom@woodytoys.be à laquelle ils auront acces grace a un logiciel client mail (MUA)
+Chaque employé disposera de sa propre adresse au format nom.prénom@woodytoys.be à laquelle ils auront acces grace a un logiciel client mail (MUA)
 
 L'entreprise posede aussi deux adresses génériques : contact@woodytoys.be et b2b@woodytoys.be
 
