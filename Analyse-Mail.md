@@ -29,11 +29,29 @@ De nombreuses solutions sont diposnibles poour les serveures SMTP mais nous allo
 
 * Qmail : service simple d'utilisation, il n'est cependant plus mis a jour depuis un certain temps ce qui peut poser certain problèmes de sécurité.
 
-* Postfix : le second service SMTP le plus utilisé apres Exim, il presnet par defaut sur plusieurs systemes d'exploitation, 
+* Postfix : le second service SMTP le plus utilisé apres Exim, il presnet par defaut sur plusieurs systemes d'exploitation, il est régulieremnt mis a jour et bien documenté, sa mise en place est assez simple et il est aussi réputé pour sa sécuité. 
+
+# Choix et justification de la solution
+
+### POP3/IMAP : 
+
+Nous avons beson d'acceder aux mails depuis l'interieur et l'exterieur de l'entreprive, c'est pourquoi nous alons utiliserle protocol IMAP car ce n'est pas possible avec POP3. nous avons choisit Devecot car il est gratuit, propose un package tres complet et est tres bien documenté et ainsi relativement facile a mettre en place. 
+
+### SMTP : 
+
+Notre choix s'est porté sur Postfix car il est deja intégré a Dovecot et sa popularité le rend plus fiable 
+
+### Le Client : nous allons utiliser le MUA integré a Postfix : PostfixAdmin pour plus de facilité de configuration 
 
 
 
 
-## Comparaison différentes solutions
-## Choix, descriptif et justification de la solution
-# Configuration
+
+
+
+
+
+
+
+
+
