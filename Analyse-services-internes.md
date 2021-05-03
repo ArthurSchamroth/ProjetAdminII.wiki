@@ -15,6 +15,8 @@ Les possibilités les plus connues concernant les serveurs Web sont Nginx, Apach
       * IIS : Il est compris dans Windows directement et est développé par Microsoft. C’est le troisième service web le plus utilisé après Apache et Nginx. Le défaut d’IIS est qu’il est réservé à une utilisation sous Windows.
   3.	Pour la base de données
       * Nous utiliserions une base de données MySQL car celle-ci nous a été demandée dans le cahier de charge du projet. Elle se situera dans le réseau interne car il est plus simple de la rapprocher des services qui l'utilise régulièrement tel que le web ERP.
+  4. Web ERP
+      * Le site web interne au réseau de l'entreprise doit être dynamique, la base de données sera utilisée en temps réel. Un des langages les plus utiliser en développement web est PHP. Il nous permettra de faire des requêtes à la base de données. PHP est un langage de backend, il fait la liaison entre le frontend et la base de données. PHP est souvent utilisé avec Apache lorsqu'il faut mettre en place des serveurs "tout en un" comme un WAMP, qui reprend Windows, Apache, MySQL et PHP.
 
 ## Listing et Description
 * MaraDNS : Il s'agit d'un serveur DNS présent, dans sa dernière version stable, sur les dépôts officiels de Debian. Il s'agit également d'un serveur autoritaire et non d'un serveur récursif, ce qui signifie qu'il s'agira du dernier de tous les serveurs DNS interrogés à donner l'IP finale recherchée par tout le processus.
