@@ -6,14 +6,14 @@
   * Un service web
 
 * Les différentes possibilités : 
-  1) Pour le DNS
+  1. Pour le DNS
 Nous auront besoin d’un résolveur et un SOA interne.
-  2) Pour le serveur Web
+  2. Pour le serveur Web
 Les possibilités les plus connues concernant les serveurs Web sont Nginx, Apache et IIS
       * Nginx : Comme Apache, Nginx est un service d’hébergement web. C’est un serveur web open source et il est le plus utiliser après Apache. Nginx dépasse petit à petit Apache sur certains points.
       * Apache : Apache est un serveur web open source utiliser dans différents systèmes d’exploitations comme Unix et Windows. Les serveurs sous Apache sont souvent utiliser avec des bases de données MySQL.
       * IIS : Il est compris dans Windows directement et est développé par Microsoft. C’est le troisième service web le plus utilisé après Apache et Nginx. Le défaut d’IIS est qu’il est réservé à une utilisation sous Windows.
-  3)	Pour la base de données
+  3.	Pour la base de données
       * Nous utiliserions une base de données MySQL car celle-ci nous a été demandée dans le cahier de charge du projet. Elle se situera dans le réseau interne car il est plus simple de la rapprocher des services qui l'utilise régulièrement tel que le web ERP.
 
 ## Listing et Description
